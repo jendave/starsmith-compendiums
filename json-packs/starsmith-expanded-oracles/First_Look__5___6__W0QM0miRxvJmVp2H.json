@@ -154,7 +154,7 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "description": "Rotational gravity generat",
+      "description": "Rotational gravity generator",
       "name": "",
       "_key": "!tables.results!W0QM0miRxvJmVp2H.w2zUg1lInQDChbz0"
     },
@@ -593,7 +593,7 @@
     "coreVersion": "13.351",
     "createdTime": 1692676461226,
     "modifiedTime": 1699041686179,
-    "lastModifiedBy": "mrx6ioSDzeIA0D08",
+    "lastModifiedBy": null,
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null
@@ -601,8 +601,7 @@
   "_id": "W0QM0miRxvJmVp2H",
   "sort": 1557032,
   "ownership": {
-    "default": 0,
-    "pvGXRm1tqcLrB73Z": 3
+    "default": 0
   },
   "_key": "!tables!W0QM0miRxvJmVp2H"
 }

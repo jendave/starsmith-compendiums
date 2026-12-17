@@ -180,7 +180,7 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "description": "Sister planet in the same orbit but  opposite  the  star",
+      "description": "Sister planet in the same orbit but opposite the star",
       "name": "",
       "_key": "!tables.results!YdzwvZU2wgPhmQ7d.r0n7qv84wmxvJ7yM"
     },
@@ -281,7 +281,7 @@
     "coreVersion": "13.351",
     "createdTime": 1692676402122,
     "modifiedTime": 1699054383802,
-    "lastModifiedBy": "mrx6ioSDzeIA0D08",
+    "lastModifiedBy": null,
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null
@@ -289,8 +289,7 @@
   "_id": "YdzwvZU2wgPhmQ7d",
   "sort": 600000,
   "ownership": {
-    "default": 0,
-    "pvGXRm1tqcLrB73Z": 3
+    "default": 0
   },
   "_key": "!tables!YdzwvZU2wgPhmQ7d"
 }

@@ -186,7 +186,7 @@
     },
     {
       "range": [
-        35,
+        36,
         40
       ],
       "_id": "LM6Gsz91P0VpSPb1",
@@ -212,7 +212,7 @@
     },
     {
       "range": [
-        40,
+        41,
         45
       ],
       "_id": "HPsg0bnnlo72Vnt4",
@@ -238,7 +238,7 @@
     },
     {
       "range": [
-        45,
+        46,
         50
       ],
       "_id": "WKDIe4ZDnmHoVeSg",
@@ -264,7 +264,7 @@
     },
     {
       "range": [
-        50,
+        51,
         55
       ],
       "_id": "dy1ErhoIfbR0aWyH",
@@ -290,7 +290,7 @@
     },
     {
       "range": [
-        55,
+        56,
         60
       ],
       "_id": "zDIqRVm26hmpTKtS",
@@ -316,7 +316,7 @@
     },
     {
       "range": [
-        60,
+        61,
         65
       ],
       "_id": "QMbrWe2iqolinlAc",
@@ -342,7 +342,7 @@
     },
     {
       "range": [
-        65,
+        66,
         70
       ],
       "_id": "2ZaiZNRHs0PCqwP9",
@@ -541,7 +541,7 @@
     "coreVersion": "13.351",
     "createdTime": 1692676401795,
     "modifiedTime": 1693035144149,
-    "lastModifiedBy": "pvGXRm1tqcLrB73Z",
+    "lastModifiedBy": null,
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null
@@ -549,8 +549,7 @@
   "_id": "XiribiolFLhw9KcB",
   "sort": 0,
   "ownership": {
-    "default": 0,
-    "pvGXRm1tqcLrB73Z": 3
+    "default": 0
   },
   "_key": "!tables!XiribiolFLhw9KcB"
 }

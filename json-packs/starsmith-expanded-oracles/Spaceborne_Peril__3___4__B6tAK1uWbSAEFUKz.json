@@ -570,7 +570,7 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "description": "Power surge broadcasts your location throughout  the  sector",
+      "description": "Power surge broadcasts your location throughout the sector",
       "name": "",
       "_key": "!tables.results!B6tAK1uWbSAEFUKz.Yiz8X3DtZtKzUtY0"
     },
@@ -933,7 +933,7 @@
     "coreVersion": "13.351",
     "createdTime": 1692676313224,
     "modifiedTime": 1699002177539,
-    "lastModifiedBy": "mrx6ioSDzeIA0D08",
+    "lastModifiedBy": null,
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null
@@ -941,8 +941,7 @@
   "_id": "B6tAK1uWbSAEFUKz",
   "sort": 2196875,
   "ownership": {
-    "default": 0,
-    "pvGXRm1tqcLrB73Z": 3
+    "default": 0
   },
   "_key": "!tables!B6tAK1uWbSAEFUKz"
 }

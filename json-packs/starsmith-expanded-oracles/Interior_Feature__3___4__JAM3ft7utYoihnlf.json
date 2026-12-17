@@ -414,7 +414,7 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "description": "Inscrutable object flashing with light or warning  beeps",
+      "description": "Inscrutable object flashing with light or warning beeps",
       "name": "",
       "_key": "!tables.results!JAM3ft7utYoihnlf.6CXuoX92Cqdbh3UG"
     },
@@ -959,7 +959,7 @@
     "coreVersion": "13.351",
     "createdTime": 1692676692301,
     "modifiedTime": 1699042069566,
-    "lastModifiedBy": "mrx6ioSDzeIA0D08",
+    "lastModifiedBy": null,
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null
@@ -967,8 +967,7 @@
   "_id": "JAM3ft7utYoihnlf",
   "sort": 500000,
   "ownership": {
-    "default": 0,
-    "pvGXRm1tqcLrB73Z": 3
+    "default": 0
   },
   "_key": "!tables!JAM3ft7utYoihnlf"
 }

@@ -24,7 +24,7 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "description": "<p>@Compendium[starsmith-expanded-oracles.starsmithexpandedoracles.RollTable.FDvT6fPqV2zshZRQ]{Corporation}</p><p>Influential business that rules  economically</p>",
+      "description": "<p>@Compendium[starsmith-expanded-oracles.starsmithexpandedoracles.RollTable.FDvT6fPqV2zshZRQ]{Corporation}</p><p>Influential business that rules economically</p>",
       "name": "",
       "_key": "!tables.results!tvatzl8nPjjuAAgm.FrETZ6GPt75jPo6S"
     },
@@ -99,7 +99,7 @@
     "coreVersion": "13.351",
     "createdTime": 1692676597042,
     "modifiedTime": 1693866838024,
-    "lastModifiedBy": "pvGXRm1tqcLrB73Z",
+    "lastModifiedBy": null,
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null
@@ -107,8 +107,7 @@
   "_id": "tvatzl8nPjjuAAgm",
   "sort": 25000,
   "ownership": {
-    "default": 0,
-    "pvGXRm1tqcLrB73Z": 3
+    "default": 0
   },
   "_key": "!tables!tvatzl8nPjjuAAgm"
 }

@@ -24,7 +24,7 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "description": "Debris field falling on larger planetary  fragments",
+      "description": "Debris field falling on larger planetary fragments",
       "name": "",
       "_key": "!tables.results!fJV0agGCQh7hfzW8.S0XLDW7JrIvBl6Hj"
     },
@@ -281,7 +281,7 @@
     "coreVersion": "13.351",
     "createdTime": 1692676402026,
     "modifiedTime": 1699054156371,
-    "lastModifiedBy": "mrx6ioSDzeIA0D08",
+    "lastModifiedBy": null,
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null
@@ -289,8 +289,7 @@
   "_id": "fJV0agGCQh7hfzW8",
   "sort": 0,
   "ownership": {
-    "default": 0,
-    "pvGXRm1tqcLrB73Z": 3
+    "default": 0
   },
   "_key": "!tables!fJV0agGCQh7hfzW8"
 }

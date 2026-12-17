@@ -283,7 +283,7 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "description": "Surveillance  experts",
+      "description": "Surveillance experts",
       "name": "",
       "img": "icons/dice/d10black.svg",
       "_key": "!tables.results!IQxQ2I356Vz0TSGB.tZ4dG39BB08SLmLi"
@@ -330,7 +330,7 @@
         "systemVersion": null,
         "createdTime": null,
         "modifiedTime": 1785624035533,
-        "lastModifiedBy": "OX4yvkc0FcRTWOpP",
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -363,7 +363,7 @@
         "systemVersion": "1.28.0",
         "createdTime": 1785623998496,
         "modifiedTime": 1785624024033,
-        "lastModifiedBy": "OX4yvkc0FcRTWOpP"
+        "lastModifiedBy": null
       },
       "documentUuid": "Compendium.starsmith-expanded-oracles.starsmithexpandedoracles.RollTable.IQxQ2I356Vz0TSGB",
       "_key": "!tables.results!IQxQ2I356Vz0TSGB.Jz58VcDRG2p6TBEI"
@@ -387,7 +387,7 @@
     "coreVersion": "13.351",
     "createdTime": 1692676597222,
     "modifiedTime": 1785624007585,
-    "lastModifiedBy": "OX4yvkc0FcRTWOpP",
+    "lastModifiedBy": null,
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null
@@ -395,8 +395,7 @@
   "_id": "IQxQ2I356Vz0TSGB",
   "sort": 199927,
   "ownership": {
-    "default": 0,
-    "pvGXRm1tqcLrB73Z": 3
+    "default": 0
   },
   "_key": "!tables!IQxQ2I356Vz0TSGB"
 }

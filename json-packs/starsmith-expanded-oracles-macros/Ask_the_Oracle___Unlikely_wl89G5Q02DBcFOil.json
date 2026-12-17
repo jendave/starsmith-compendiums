@@ -7,8 +7,7 @@
   "scope": "global",
   "command": "ot = await CONFIG.IRONSWORN.OracleTable.getByDsId('move.oracle_rollable:starforged/fate/ask_the_oracle.unlikely')\not.draw()",
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "flags": {},
   "_stats": {
@@ -19,7 +18,7 @@
     "systemVersion": "1.24.7",
     "createdTime": 1731306102384,
     "modifiedTime": 1763446214971,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": null
   },
   "_id": "wl89G5Q02DBcFOil",

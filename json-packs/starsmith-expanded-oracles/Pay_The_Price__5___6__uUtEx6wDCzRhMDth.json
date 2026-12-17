@@ -154,7 +154,7 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "description": "A bounty has been put out for you or a friend, companion,  or ally.",
+      "description": "A bounty has been put out for you or a friend, companion, or ally.",
       "name": "",
       "_key": "!tables.results!uUtEx6wDCzRhMDth.8qDH2gnxAJ126q0H"
     },
@@ -569,7 +569,7 @@
     "coreVersion": "13.351",
     "createdTime": 1692676749917,
     "modifiedTime": 1693071807007,
-    "lastModifiedBy": "pvGXRm1tqcLrB73Z",
+    "lastModifiedBy": null,
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null
@@ -577,8 +577,7 @@
   "_id": "uUtEx6wDCzRhMDth",
   "sort": 900000,
   "ownership": {
-    "default": 0,
-    "pvGXRm1tqcLrB73Z": 3
+    "default": 0
   },
   "_key": "!tables!uUtEx6wDCzRhMDth"
 }

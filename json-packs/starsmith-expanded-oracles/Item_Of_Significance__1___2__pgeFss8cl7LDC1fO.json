@@ -544,7 +544,7 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "description": "Circle of salt disturbed in  one direction",
+      "description": "Circle of salt disturbed in one direction",
       "name": "",
       "_key": "!tables.results!pgeFss8cl7LDC1fO.QEHbdBTaTRY5JY79"
     },
@@ -2621,7 +2621,7 @@
     "coreVersion": "13.351",
     "createdTime": 1692676735929,
     "modifiedTime": 1693071674118,
-    "lastModifiedBy": "pvGXRm1tqcLrB73Z",
+    "lastModifiedBy": null,
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null
@@ -2629,8 +2629,7 @@
   "_id": "pgeFss8cl7LDC1fO",
   "sort": 650000,
   "ownership": {
-    "default": 0,
-    "pvGXRm1tqcLrB73Z": 3
+    "default": 0
   },
   "_key": "!tables!pgeFss8cl7LDC1fO"
 }

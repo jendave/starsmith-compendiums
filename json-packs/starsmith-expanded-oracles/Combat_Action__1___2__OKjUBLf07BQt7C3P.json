@@ -336,7 +336,7 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "description": "Leverage the advantage of a weapon or   ability",
+      "description": "Leverage the advantage of a weapon or ability",
       "name": "",
       "_key": "!tables.results!OKjUBLf07BQt7C3P.90ibGjjzees03Ju7"
     },
@@ -907,7 +907,7 @@
     "coreVersion": "13.351",
     "createdTime": 1692676736013,
     "modifiedTime": 1693071650401,
-    "lastModifiedBy": "pvGXRm1tqcLrB73Z",
+    "lastModifiedBy": null,
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null
@@ -915,8 +915,7 @@
   "_id": "OKjUBLf07BQt7C3P",
   "sort": 1525000,
   "ownership": {
-    "default": 0,
-    "pvGXRm1tqcLrB73Z": 3
+    "default": 0
   },
   "_key": "!tables!OKjUBLf07BQt7C3P"
 }

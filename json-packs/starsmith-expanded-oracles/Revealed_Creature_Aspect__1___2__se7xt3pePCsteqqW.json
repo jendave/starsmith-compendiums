@@ -1038,7 +1038,7 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "description": "Proboscis or inner   jaw",
+      "description": "Proboscis or inner jaw",
       "name": "",
       "_key": "!tables.results!se7xt3pePCsteqqW.XSdwVYpJGe13H6OC"
     },
@@ -1321,7 +1321,7 @@
     "coreVersion": "13.351",
     "createdTime": 1692676547762,
     "modifiedTime": 1693042444021,
-    "lastModifiedBy": "pvGXRm1tqcLrB73Z",
+    "lastModifiedBy": null,
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null
@@ -1329,8 +1329,7 @@
   "_id": "se7xt3pePCsteqqW",
   "sort": 475000,
   "ownership": {
-    "default": 0,
-    "pvGXRm1tqcLrB73Z": 3
+    "default": 0
   },
   "_key": "!tables!se7xt3pePCsteqqW"
 }

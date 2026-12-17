@@ -206,7 +206,7 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "description": "<a class=\"entity-link oracle-category-link\" data-dsid=\"oracle_rollable:starforged/core/descriptor_starsmith\"><i class=\"fa fa-caret-right\"></i> Descriptor</a> + <a class=\"entity-link oracle-category-link\" data-dsid=\"oracle_rollable:starforged/core/focus_starsmith \"><i class=\"fa fa-caret-right\"></i> Focus</a>",
+      "description": "<a class=\"entity-link oracle-category-link\" data-dsid=\"oracle_rollable:starforged/core/descriptor_starsmith\"><i class=\"fa fa-caret-right\"></i> Descriptor</a> + <a class=\"entity-link oracle-category-link\" data-dsid=\"oracle_rollable:starforged/core/focus_starsmith\"><i class=\"fa fa-caret-right\"></i> Focus</a>",
       "name": "",
       "_key": "!tables.results!uVLY1hKVNPninkIq.KM5Jk3iZtoKX3zPn"
     },
@@ -650,7 +650,7 @@
     "coreVersion": "13.351",
     "createdTime": 1692676313150,
     "modifiedTime": 1699001489099,
-    "lastModifiedBy": "mrx6ioSDzeIA0D08",
+    "lastModifiedBy": null,
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null
@@ -658,8 +658,7 @@
   "_id": "uVLY1hKVNPninkIq",
   "sort": 900000,
   "ownership": {
-    "default": 0,
-    "pvGXRm1tqcLrB73Z": 3
+    "default": 0
   },
   "_key": "!tables!uVLY1hKVNPninkIq"
 }

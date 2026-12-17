@@ -2,11 +2,33 @@
 
 [Starsmith Compendiums for Ironsworn: Starforged](https://foundryvtt.com/packages/starsmith-expanded-oracles)
 
-## [3.0.1](https://github.com/jendave/ironsmith-compendiums/blob/main/CHANGELOG.md) (2026-08-23)
+## [4.0.0](https://github.com/jendave/starsmith-compendiums/blob/main/CHANGELOG.md) (2026-12-17)
+
+* Updated the macros so they no longer log deprecation warnings in Foundry v13 and v14.
+  * The Action Roll, Progress Roll and Build Starting Sector dialogs use the v13 dialog framework. Closing the Action Roll or Progress Roll dialog without confirming now rolls nothing.
+  * Fixed the Action Roll chat heading.
+* The Starsmith oracles stay in the character sheet's oracle tree when the system's rulesets are changed, instead of disappearing until the world is reloaded.
+* Removed a console message logged on every world load.
+* The `Enable Oracles in Default Tree` setting text is now in `lang/en.json`.
+* Fixed `Basic Form`, whose first row (Aquatic) was an empty link.
+* Fixed `Starship Type (1 - 2)` (Courier) and `Starship Type (5 - 6)` (Shipwright) rows.
+* Fixed a broken Focus link in `Expanse (5 - 6)`.
+* Removed stray double spaces from oracle results and doubled paragraph tags from the Theme Type oracles.
+* Add the Starsmith oracles to the Location sheet with the new "Add Starsmith oracles to Location dialog" game setting, off by default. Planets, settlements, derelicts and precursor vaults get a "(Starsmith)" button under each oracle Starsmith expands, a settlement gets Location and a Vital World gets Quick Flora. A Starsmith oracle split into (1 - 2), (3 - 4) and (5 - 6) tables rolls one of them at random. Stars get the 26 Starsmith star types, which the random type button can roll, and the random name button of planets and settlements rolls the Starsmith name tables. Requires a version of the Ironsworn & Starforged system with location sheet extensions.
+* Add the `Add Starsmith oracles to moves` game setting, off by default: Pay the Price, Make a Discovery and Confront Chaos offer their Starsmith oracle beside their own. Requires a version of the Ironsworn & Starforged system with move oracle extensions.
+* Add the `Roll Starsmith names for new characters` game setting, off by default: the Create Actor dialog's random Starforged name rolls the Starsmith name tables. Requires a version of the Ironsworn & Starforged system with character name extensions.
+* Fixed ranges in `Faction Projects (5 - 6)`, `Legacy (5 - 6)` and `Sample Names (5 - 6)`.
+* Fixed the Datasworn id of `District Zones`, which placed it under Derelict instead of District.
+* Fixed typos in `Planetside Feature (5 - 6)`, `First Look (5 - 6)`, the Ice World `Sample Names (1 - 2)` and the `Medusa` asset.
+* Removed the exporting user's id from the ownership and last-modified fields of every compendium entry.
+* Added validation of the compendium sources, macros and oracle tree to the build, unit tests and CI.
+* Moved the one-off migration scripts to `script/migrations/`.
+
+## [3.0.1](https://github.com/jendave/starsmith-compendiums/blob/main/CHANGELOG.md) (2026-08-23)
 
 * Fixed typo in `Faction Relationships (3 - 4)`.
 
-## [3.0.0](https://github.com/jendave/ironsmith-compendiums/blob/main/CHANGELOG.md) (2026-08-03)
+## [3.0.0](https://github.com/jendave/starsmith-compendiums/blob/main/CHANGELOG.md) (2026-08-03)
 
 * Major revamp of oracles.
   * [Add "Roll twice" and "Roll three times" functionality to tables](https://github.com/jendave/starsmith-compendiums/issues/22).
@@ -15,7 +37,7 @@
   * [Add name and description to rolltables](https://github.com/jendave/starsmith-compendiums/issues/19).
   * [Bump actions/setup-node from 4 to 7](https://github.com/jendave/starsmith-compendiums/pull/23).
 
-## [2.6.0](https://github.com/jendave/ironsmith-compendiums/blob/main/CHANGELOG.md) (2026-07-10)
+## [2.6.0](https://github.com/jendave/starsmith-compendiums/blob/main/CHANGELOG.md) (2026-07-10)
 
 * Create build process.
 * Create compendiums from JSON.

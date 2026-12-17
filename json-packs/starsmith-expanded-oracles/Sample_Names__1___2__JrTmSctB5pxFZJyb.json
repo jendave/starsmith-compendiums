@@ -310,7 +310,7 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "description": "Karn,",
+      "description": "Karn",
       "name": "",
       "_key": "!tables.results!JrTmSctB5pxFZJyb.NIBVOjLCxeXomFPk"
     },
@@ -541,7 +541,7 @@
     "coreVersion": "13.351",
     "createdTime": 1692676401840,
     "modifiedTime": 1693035144149,
-    "lastModifiedBy": "pvGXRm1tqcLrB73Z",
+    "lastModifiedBy": null,
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null
@@ -549,8 +549,7 @@
   "_id": "JrTmSctB5pxFZJyb",
   "sort": 0,
   "ownership": {
-    "default": 0,
-    "pvGXRm1tqcLrB73Z": 3
+    "default": 0
   },
   "_key": "!tables!JrTmSctB5pxFZJyb"
 }

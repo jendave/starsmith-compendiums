@@ -622,7 +622,7 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "description": "Repositions or twists surrounding terrain or structures into  a maze or labyrinth",
+      "description": "Repositions or twists surrounding terrain or structures into a maze or labyrinth",
       "name": "",
       "_key": "!tables.results!tSkFbuKgAMurqmr2.uu9wBPLUgJfgOBl8"
     },
@@ -907,7 +907,7 @@
     "coreVersion": "13.351",
     "createdTime": 1692676735998,
     "modifiedTime": 1693071609411,
-    "lastModifiedBy": "pvGXRm1tqcLrB73Z",
+    "lastModifiedBy": null,
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null
@@ -915,8 +915,7 @@
   "_id": "tSkFbuKgAMurqmr2",
   "sort": 1500000,
   "ownership": {
-    "default": 0,
-    "pvGXRm1tqcLrB73Z": 3
+    "default": 0
   },
   "_key": "!tables!tSkFbuKgAMurqmr2"
 }

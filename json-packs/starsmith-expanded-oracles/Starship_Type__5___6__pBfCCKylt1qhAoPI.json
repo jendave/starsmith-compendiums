@@ -362,8 +362,8 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "description": " (Mobile drydock)",
-      "name": "Shipwright`",
+      "description": "<p>Mobile drydock</p>",
+      "name": "Shipwright",
       "_key": "!tables.results!pBfCCKylt1qhAoPI.GpBPT5lgxWfzcGS9"
     },
     {
@@ -621,7 +621,7 @@
     "coreVersion": "13.351",
     "createdTime": 1692676461192,
     "modifiedTime": 1693731314211,
-    "lastModifiedBy": "pvGXRm1tqcLrB73Z",
+    "lastModifiedBy": null,
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null
@@ -629,8 +629,7 @@
   "_id": "pBfCCKylt1qhAoPI",
   "sort": 44141,
   "ownership": {
-    "default": 0,
-    "pvGXRm1tqcLrB73Z": 3
+    "default": 0
   },
   "_key": "!tables!pBfCCKylt1qhAoPI"
 }

@@ -154,7 +154,7 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "description": "Signs of broken quarantine or virulent  disease",
+      "description": "Signs of broken quarantine or virulent disease",
       "name": "",
       "_key": "!tables.results!cNwrs8hGV1Y3duZ2.NIiq8kBtjahOCRus"
     },
@@ -335,7 +335,7 @@
     "coreVersion": "13.351",
     "createdTime": 1692676658117,
     "modifiedTime": 1699035702009,
-    "lastModifiedBy": "mrx6ioSDzeIA0D08",
+    "lastModifiedBy": null,
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null
@@ -343,8 +343,7 @@
   "_id": "cNwrs8hGV1Y3duZ2",
   "sort": 400000,
   "ownership": {
-    "default": 0,
-    "pvGXRm1tqcLrB73Z": 3
+    "default": 0
   },
   "_key": "!tables!cNwrs8hGV1Y3duZ2"
 }

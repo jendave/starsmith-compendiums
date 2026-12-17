@@ -8,11 +8,11 @@
         1
       ],
       "_id": "tNZjJcgjg1dSMD2G",
-      "type": "document",
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
-      "img": null,
+      "img": "icons/dice/d10black.svg",
       "_stats": {
         "coreVersion": "13.351",
         "systemId": null,
@@ -25,8 +25,7 @@
         "exportSource": null
       },
       "name": "",
-      "documentUuid": null,
-      "description": "",
+      "description": "Aquatic",
       "_key": "!tables.results!IMKDCMwZxzZAeRIZ.tNZjJcgjg1dSMD2G"
     },
     {
@@ -272,8 +271,7 @@
   "folder": "ZJtzfl5HMGu1auqL",
   "sort": 100009,
   "ownership": {
-    "default": 0,
-    "S0d41AhaDywX0Vut": 3
+    "default": 0
   },
   "flags": {
     "core": {}
@@ -284,7 +282,7 @@
     "coreVersion": "13.351",
     "createdTime": 1708144753548,
     "modifiedTime": 1708148087791,
-    "lastModifiedBy": "S0d41AhaDywX0Vut",
+    "lastModifiedBy": null,
     "compendiumSource": "RollTable.IMKDCMwZxzZAeRIZ",
     "duplicateSource": null,
     "exportSource": null

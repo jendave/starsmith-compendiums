@@ -102,7 +102,7 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "description": "Opening to influence the lifeform to your  benefit",
+      "description": "Opening to influence the lifeform to your benefit",
       "name": "",
       "_key": "!tables.results!nQO4HP5VjRmCvb81.jNR51waKeUwS05j8"
     },
@@ -151,7 +151,7 @@
     "coreVersion": "13.351",
     "createdTime": 1692676712182,
     "modifiedTime": 1693777062875,
-    "lastModifiedBy": "pvGXRm1tqcLrB73Z",
+    "lastModifiedBy": null,
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null
@@ -159,8 +159,7 @@
   "_id": "nQO4HP5VjRmCvb81",
   "sort": 300000,
   "ownership": {
-    "default": 0,
-    "pvGXRm1tqcLrB73Z": 3
+    "default": 0
   },
   "_key": "!tables!nQO4HP5VjRmCvb81"
 }

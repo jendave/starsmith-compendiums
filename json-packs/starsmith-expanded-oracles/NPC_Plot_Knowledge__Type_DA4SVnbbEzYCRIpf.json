@@ -882,7 +882,7 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "description": "The truth is the exact opposite of what the PCs thought  about",
+      "description": "The truth is the exact opposite of what the PCs thought about",
       "name": "",
       "_key": "!tables.results!DA4SVnbbEzYCRIpf.QYGDiGoyViCmD7yj"
     }
@@ -905,7 +905,7 @@
     "coreVersion": "13.351",
     "createdTime": 1692676518590,
     "modifiedTime": 1693042357749,
-    "lastModifiedBy": "pvGXRm1tqcLrB73Z",
+    "lastModifiedBy": null,
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null
@@ -913,8 +913,7 @@
   "_id": "DA4SVnbbEzYCRIpf",
   "sort": 2950000,
   "ownership": {
-    "default": 0,
-    "pvGXRm1tqcLrB73Z": 3
+    "default": 0
   },
   "_key": "!tables!DA4SVnbbEzYCRIpf"
 }

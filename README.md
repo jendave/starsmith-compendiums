@@ -24,7 +24,7 @@ FoundryVTT compendiums of the Starsmith supplements for Ironsworn: Starforged by
 
 ## Module Installation
 
-To install the module, search for `Starsmith` or `Starforged` in the `Add-On Modules` tab of of the Foundry VTT game setup screen. Then click on `Install`.
+To install the module, search for `Starsmith` or `Starforged` in the `Add-On Modules` tab of the Foundry VTT game setup screen. Then click on `Install`.
 
 Or use this URL and click on `Install`:
 
@@ -49,11 +49,29 @@ If this is not desired, then uncheck the `Enable Oracles in Default Tree` in `Co
 The Oracles can also be added to the character sheet by using the `Custom Folders` method below.
 The Assets can be added to the character sheet by using the `Custom Folders` method below.
 
+### Starsmith Oracles on the Location Sheet
+
+Turn on the `Add Starsmith oracles to Location dialog` game setting (Game Settings → Configure Settings → Starsmith Compendiums). It is off by default. Changing it reloads the world.
+
+* Planet, Settlement, Derelict and Precursor Vault locations get a `(Starsmith)` button in a row under each Starforged oracle that Starsmith expands, such as `Observed from space (Starsmith)` and `Settlement trouble (Starsmith)`.
+* A Settlement also gets the Starsmith `Location` oracle, and a Vital World the `Quick Flora` oracles.
+* Starsmith splits most oracles into `(1 - 2)`, `(3 - 4)` and `(5 - 6)` tables chosen with a d6. The button rolls one of the three at random.
+* `Observed from space (Starsmith)` and `Planetside feature (Starsmith)` show `(roll 1-2)`: like the rulebook oracles, roll them once or twice.
+* Star locations get the 26 new star types of the Starsmith `Stellar Object` oracle, listed under a `Starsmith` heading in the type list. The random type button rolls them too: like the book's d6, it uses the rulebook table on a 1 or 2 and a Starsmith table on a 3 to 6.
+* The random name button of Starforged planets and of settlements rolls the Starsmith name tables, which include the rulebook's names.
+* Requires a version of the [Ironsworn & Starforged](https://foundryvtt.com/packages/foundry-ironsworn) system with location sheet extensions. With older versions the location sheet is unchanged.
+
+### Starsmith Oracles on Moves and Character Names
+
+* Turn on the `Add Starsmith oracles to moves` game setting to have `Pay the Price`, `Make a Discovery` and `Confront Chaos` offer `Pay the Price (Starsmith)` and so on beside their own oracle: on the move, on its chat card, on its roll result and in the menu of a link to it. One of the Starsmith oracle's three tables is rolled at random.
+* Turn on the `Roll Starsmith names for new characters` game setting to have the random Starforged name in the `Create Actor` dialog roll the Starsmith `Given Name` and `Family Name` tables, which include the rulebook's names.
+* Both are off by default and need a version of the [Ironsworn & Starforged](https://foundryvtt.com/packages/foundry-ironsworn) system with move oracle and character name extensions.
+
 Macros for Starship Registry Number, Dice rolling and NPC generation can be found in the `Starsmith Expanded Oracles Macros` compendium. Drag and drop any you need into the macro toolbar. Macros use the current `Roll Mode` when executed.
 
 ### (Optional) Use Custom Folders to add Oracles, Assets, Truths and Moves to the Character Sheet
 
-* If integrating the Starsmith Oracles directly into the default Oracle Tree if not desired, then use this method to add the Starsmith Oracles.
+* If integrating the Starsmith Oracles directly into the default Oracle Tree is not desired, then use this method to add the Starsmith Oracles.
   * If it does not already exist, create a `Custom Oracles` folder in `Rollable Tables` tab called:
     * `Custom Oracles` - EN
     * `Oráculos personalizados` - ES
@@ -92,13 +110,21 @@ Macros for Starship Registry Number, Dice rolling and NPC generation can be foun
 
 #### Build Starting Sector Macro
 
-* Try out the [starting sector generation macro](https://github.com/jendave/starsmith-compendiums/blob/main/src/macros/build-starting-sector.js) to generate an entire starting sector with settlements, planets, stars, passages and a connection. It is located in the Look for it in the `Starsmith Expanded Oracles Macros` Compendium.
+* Try out the [starting sector generation macro](https://github.com/jendave/starsmith-compendiums/blob/main/json-packs/starsmith-expanded-oracles-macros/Build_Starting_Sector_fCezlO5PHoY1dp4o.json) to generate an entire starting sector with settlements, planets, stars, passages and a connection. Look for it in the `Starsmith Expanded Oracles Macros` Compendium.
 * For full functionality, include the following modules:
   * [Token Attacher](https://foundryvtt.com/packages/token-attacher) - for attaching planets to settlements.
   * [JB2A - Jules&Ben's Animated Assets](https://foundryvtt.com/packages/JB2A_DnD5e) - for creating passages between settlements.
   * [Sequencer](https://foundryvtt.com/packages/sequencer) - for creating passages between settlements.
   
 ![Animated preview of Build Starting Sector Macro](https://github.com/jendave/starforged-custom-compendiums/blob/main/docs/build-starting-sector-macro.gif?raw=true)
+
+## Development
+
+* `npm test` runs the unit tests (Vitest).
+* `npm run validate` checks the manifest, the compendium sources (including that no entry carries a user id from the world it was exported from), roll table ranges, links between documents, the macros and the oracle tree in `esmodules/oracle-data.js`. Links into foundry-ironsworn, Starforged Custom Compendiums and Ironsmith, and the oracle tree's links into the system's Starforged oracles, are checked when those projects are checked out alongside this one.
+* `npm run build` validates, then assembles the module under `dist/` and compiles `json-packs/` into `dist/packs/`. Close Foundry first if it has the packs open.
+* `npm run check` runs the tests and the build, as CI does.
+* `script/migrations/` holds one-off scripts that have already been applied to the pack sources; see its README.
 
 ## Troubleshooting
 

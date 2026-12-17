@@ -3,13 +3,19 @@
   "name": "starsmith-expanded-oracles",
   "description": "Starsmith compendiums for Foundry VTT",
   "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
   "scripts": {
     "clean": "rm -rf dist",
-    "build": "npm run clean && script/stage-dist && script/build-packs",
+    "validate": "node script/validate.mjs",
+    "build": "npm run clean && npm run validate && script/stage-dist && script/build-packs",
     "pack": "script/build-packs",
-    "unpack": "script/extract-packs"
+    "unpack": "script/extract-packs",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check": "npm run test && npm run build"
   },
   "devDependencies": {
-    "@foundryvtt/foundryvtt-cli": "^3.0.4"
+    "@foundryvtt/foundryvtt-cli": "^3.0.4",
+    "vitest": "^5.1.2"
   }
 }

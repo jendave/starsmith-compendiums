@@ -192,9 +192,9 @@
   "displayRoll": true,
   "flags": {
     "foundry-ironsworn": {
-      "dfid": "Starsmith/Oracles/Derelict/District_Zones",
-      "category": "Starsmith/Oracles/Derelict",
-      "dsid": "oracle_rollable:starforged/derelict/district_zones_starsmith"
+      "dfid": "Starsmith/Oracles/District/District_Zones",
+      "category": "Starsmith/Oracles/District",
+      "dsid": "oracle_rollable:starforged/district/district_zones_starsmith"
     }
   },
   "_stats": {
@@ -203,7 +203,7 @@
     "coreVersion": "13.351",
     "createdTime": 1692676658058,
     "modifiedTime": 1693870646675,
-    "lastModifiedBy": "pvGXRm1tqcLrB73Z",
+    "lastModifiedBy": null,
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null
@@ -211,8 +211,7 @@
   "_id": "nUFEtdo8YAyJs0Qp",
   "sort": 100000,
   "ownership": {
-    "default": 0,
-    "pvGXRm1tqcLrB73Z": 3
+    "default": 0
   },
   "_key": "!tables!nUFEtdo8YAyJs0Qp"
 }

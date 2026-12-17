@@ -905,7 +905,7 @@
     "coreVersion": "13.351",
     "createdTime": 1692676518596,
     "modifiedTime": 1693042355496,
-    "lastModifiedBy": "pvGXRm1tqcLrB73Z",
+    "lastModifiedBy": null,
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null
@@ -913,8 +913,7 @@
   "_id": "JEj8oBuwhiEFg5qM",
   "sort": 3000000,
   "ownership": {
-    "default": 0,
-    "pvGXRm1tqcLrB73Z": 3
+    "default": 0
   },
   "_key": "!tables!JEj8oBuwhiEFg5qM"
 }

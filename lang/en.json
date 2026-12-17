@@ -385,6 +385,57 @@
       "stellar_object_label": "Stellar Object (Starsmith)",
       "peril_label": "Spaceborne Peril (Starsmith)",
       "opportunity_label": "Spaceborne Opportunity (Starsmith)"
+    },
+    "SETTINGS": {
+      "OracleTree": {
+        "Name": "Enable Oracles in Default Tree",
+        "Hint": "Add the Starsmith oracles to the oracle tree of the character sheet. The Starforged ruleset must also be enabled."
+      },
+      "LocationOracles": {
+        "Name": "Add Starsmith oracles to Location dialog",
+        "Hint": "Add the Starsmith oracles to Location actors: a \"(Starsmith)\" button under each planet, settlement, derelict and precursor vault oracle that Starsmith expands, plus a settlement's Location and a Vital World's Quick Flora. Stars get the Starsmith star types, which the random type button can roll, and planets and settlements roll Starsmith names. A Starsmith oracle split across three tables rolls one of them at random. Requires a version of the Ironsworn & Starforged system with location sheet extensions."
+      },
+      "MoveOracles": {
+        "Name": "Add Starsmith oracles to moves",
+        "Hint": "Pay the Price, Make a Discovery and Confront Chaos offer the Starsmith version of their oracle beside their own: on the move, its chat card, its roll result and the menu of a link to it. One of the Starsmith oracle's three tables is rolled at random. Requires a version of the Ironsworn & Starforged system with move oracle extensions."
+      },
+      "CharacterNames": {
+        "Name": "Roll Starsmith names for new characters",
+        "Hint": "The random Starforged name in the Create Actor dialog rolls the Starsmith Given Name and Family Name tables, which include the rulebook's names. Requires a version of the Ironsworn & Starforged system with character name extensions."
+      }
+    },
+    "LOCATION": {
+      "Title": "{title} (Starsmith)",
+      "Quantity": "roll {qty}",
+      "Group": "Starsmith",
+      "STAR": {
+        "SicklyGreen": "Sickly Green Star",
+        "VibrantPink": "Vibrant Pink Star",
+        "BlindingWhite": "Blinding White Star",
+        "EtherealPurple": "Ethereal Purple Star",
+        "Protostar": "Protostar",
+        "BlackDwarf": "Black Dwarf",
+        "Excited": "Excited Star",
+        "Magnetar": "Magnetar",
+        "Cluster": "Star Cluster",
+        "QuasiStar": "Quasi-Star",
+        "Preon": "Preon Star",
+        "DysonSphere": "Decaying Dyson Sphere",
+        "DarkMatter": "Dark Matter Star",
+        "DullRed": "Dull Red Star",
+        "FlaringOrange": "Flaring Orange Star",
+        "PaleBlue": "Pale Blue Star",
+        "GhostlyGray": "Ghostly Gray Star",
+        "Nursery": "Star Nursery",
+        "BrownDwarf": "Brown Dwarf",
+        "ImpossibleElement": "Impossible Element Star",
+        "Pulsar": "Pulsar",
+        "DistantBinary": "Distant Binary Stars",
+        "WhiteHole": "White Hole",
+        "Quark": "Quark Star",
+        "Ringworld": "Leaking Ringworld",
+        "Wormhole": "Unstable Wormhole"
+      }
     }
   }
 }

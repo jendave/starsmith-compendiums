@@ -330,7 +330,7 @@
         "systemVersion": null,
         "createdTime": null,
         "modifiedTime": 1785623980865,
-        "lastModifiedBy": "OX4yvkc0FcRTWOpP",
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -363,7 +363,7 @@
         "systemVersion": "1.28.0",
         "createdTime": 1785623930059,
         "modifiedTime": 1785623966716,
-        "lastModifiedBy": "OX4yvkc0FcRTWOpP"
+        "lastModifiedBy": null
       },
       "documentUuid": "Compendium.starsmith-expanded-oracles.starsmithexpandedoracles.RollTable.FDvT6fPqV2zshZRQ",
       "_key": "!tables.results!FDvT6fPqV2zshZRQ.31N90eHlm2FowEe2"
@@ -387,7 +387,7 @@
     "coreVersion": "13.351",
     "createdTime": 1692676597172,
     "modifiedTime": 1785623958520,
-    "lastModifiedBy": "OX4yvkc0FcRTWOpP",
+    "lastModifiedBy": null,
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null
@@ -395,8 +395,7 @@
   "_id": "FDvT6fPqV2zshZRQ",
   "sort": 198829,
   "ownership": {
-    "default": 0,
-    "pvGXRm1tqcLrB73Z": 3
+    "default": 0
   },
   "_key": "!tables!FDvT6fPqV2zshZRQ"
 }
